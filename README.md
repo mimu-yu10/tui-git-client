@@ -1,4 +1,4 @@
-# tui-app-gac
+# tui-git-client
 
 ## 本ツールの概要
 ### 対象
@@ -16,10 +16,10 @@
 - コミットメッセージに統一性がなく、一目でどのような修正を行ったのかがわかりにくいと感じることが多かったので`#issue番号 FIX_OVERVIEW commit_message`の形式でコミットメッセージが必ず作成されるように実装した。
 
 ## 実行環境の構築
-1. 本リポジトリをクローン`git clone https://github.com/mimurayutoo/tui-gac.git`を実行
-2. クローンしたプロジェクトをビルド`go build -o gac`(gacの部分に関しては自身がこのツールを使用する際に入力したいコマンドを入れることでカスタムできる。)
-3. 管理者権限でビルドしたファイルを`/usr/local/bin/`に移動させる。`sudo mv gac(自分で設定した名前) /usr/local/bin/`(パソコンのパスワードを求められることがある。)
-4. macの`~/.config/`直下に`/gac`というディレクトリを作成して、そこに`branchIssueNum.json`という名前のファイルを作成する。
+1. 本リポジトリをクローン`git clone https://github.com/mimurayutoo/tui-git-client.git`を実行
+2. クローンしたプロジェクトをビルド`go build -o tui-git-client`(tui-git-clientの部分に関しては自身がこのツールを使用する際に入力したいコマンドを入れることでカスタムできる。)
+3. 管理者権限でビルドしたファイルを`/usr/local/bin/`に移動させる。`sudo mv tui-git-client(自分で設定した名前) /usr/local/bin/`(パソコンのパスワードを求められることがある。)
+4. macの`~/.config/`直下に`/tui-git-client`というディレクトリを作成して、そこに`branchIssueNum.json`という名前のファイルを作成する。
 
 以上の手順を踏むことでコマンドに対して本ツールの起動画面が確認できる。
 
